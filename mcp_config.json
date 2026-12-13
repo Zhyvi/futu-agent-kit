@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "futu-mcp": {
+      "command": "C:\\Program Files\\nodejs\\npx.cmd",
+      "args": ["-y", "mcp-remote@0.17.4", "https://mcp.futunn.com/partner/mcp"],
+      "timeoutSeconds": 600
+    }
+  }
+}

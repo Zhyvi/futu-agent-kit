@@ -1,0 +1,14 @@
+{
+  "name": "futu-agent-kit",
+  "displayName": "富途 Agent 工具包",
+  "version": "1.1.0",
+  "description": "富途行情、晨星研报、选股和资讯技能，连接富途官方 MCP，支持本地富途 CLI。",
+  "author": {
+    "name": "Futu Agent Kit contributors"
+  },
+  "logo": "assets/futu.png",
+  "suggestedPrompts": [
+    "使用富途 MCP 查英伟达的晨星报告，列出更新日期。",
+    "使用富途 MCP 查腾讯的报价和最近的日 K 线。"
+  ]
+}
